@@ -18,8 +18,9 @@
 <br />
 
 # 디자인요소
-### 해시태그버튼
+### 버튼
 **적용된 컴포넌트** 👉🏻 HashtagBox
+1. 해시태그버튼
 * border: 'none',
 * padding: '8px',
 * margin: '4px',
