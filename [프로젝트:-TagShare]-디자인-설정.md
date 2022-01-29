@@ -12,7 +12,7 @@
 ### 중간박스
 **적용된 컴포넌트** 👉🏻 HashtagBox, InputBox
 * (박스외부)margin: '12px 0', // 상하 12px
-* (박스내부)marginRight: '8px', // 오른쪽만 8px
+* (박스내부)marginRight: '12px', // 오른쪽만 12px
 * (박스내부)margin: '8px 0', // 상하 8px
 <br />
 <br />
@@ -32,7 +32,8 @@
 <br />
 
 ### 컬러
-* 기본흰색: '#fff',
+* 기본흰색: #fff
+* 포인트컬러: #1890ff
 <br />
 
 ### 글꼴 및 글자크기
